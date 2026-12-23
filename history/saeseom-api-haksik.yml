@@ -1,7 +1,7 @@
 url: https://saeseom-prod.llfe.handong.app/haksik
-status: up
-code: 200
-responseTime: 582
-lastUpdated: 2026-12-23T02:58:12.957Z
+status: down
+code: 502
+responseTime: 3524
+lastUpdated: 2026-12-23T20:09:48.431Z
 startTime: 2025-04-29T16:06:55.429Z
 generator: Upptime <https://github.com/upptime/upptime>
